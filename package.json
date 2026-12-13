@@ -1,0 +1,12 @@
+{
+  "name": "popcorn-time",
+  "version": "1.0.0",
+  "description": "Popcorn Time - a website for movies and series with ratings and reviews",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
