@@ -1,4 +1,4 @@
-# 🍿 Popcorn Time
+#  Popcorn Time
 
 **Popcorn Time** is a website for movies and series where users can explore movies, check ratings, and read reviews.
 
