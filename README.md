@@ -54,12 +54,6 @@ popcorn-time/
 │   ├── about.html
 │   ├── contact.html
 │   └── 404.html
-├── screenshots/
-│   ├── home.png
-│   ├── about.png
-│   ├── contact.png
-│   ├── 404.png
-│   └── popcorn-logo.png
 ├── server.js
 ├── package.json
 └── README.md
