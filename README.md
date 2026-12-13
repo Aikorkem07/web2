@@ -87,7 +87,6 @@ popcorn-time/
    http://localhost:3000
    ```
 
-Press `Ctrl + C` to stop the server.
 
 ##  Available Routes
 
